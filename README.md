@@ -13,4 +13,20 @@ Read the issues on X: [@GanachainLabs](https://x.com/GanachainLabs)
 | 046 | Product-projection localization and the QAC⁰ parity lower bound | One gate, every bit | [Release 046](https://github.com/ganachain-inc/essays/releases/tag/046) | [Read on X](https://x.com/GanachainLabs/status/2134288895676412146) |
 | 045 | Schanuel’s conjecture | Can a polynomial link e and π? | [Release 045](https://github.com/ganachain-inc/essays/releases/tag/045) | [Read on X](https://x.com/GanachainLabs/status/2133928006024577407) |
 
-© 2026 Gana Chain Inc. All rights reserved.
+## Licence
+
+Gana Chain Inc. licenses any rights it holds in these essays under
+[CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/). Where a PDF
+says “All rights reserved”, this licence applies instead.
+
+You may copy, translate, change and share the essays for non-commercial
+purposes. As an extra permission, you may do all of this for any lesson, class
+or course, free or paid, and charge what printed copies cost to make. For other
+commercial uses, such as selling the essays, write to contact@ganachain.xyz.
+
+When you share them, credit “Ganachain Essays” and the issue number in any
+reasonable way, link to this repository and to the licence, and say what you
+changed.
+
+Other people’s material in the essays, such as quotations, photos and logos,
+is not covered; its owners’ terms apply.
