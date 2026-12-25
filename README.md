@@ -6,6 +6,7 @@ Read the issues on X: [@GanachainLabs](https://x.com/GanachainLabs)
 
 | Issue | Paper | Essay | PDF | X |
 |---|---|---|---|---|
+| 052 | Exploration-based proof of the Kozma–Nitzan inequality | Finite at the threshold | [Release 052](https://github.com/ganachain-inc/essays/releases/tag/052) | [Read on X](https://x.com/GanachainLabs/status/2136492163672482089) |
 | 051 | Counterexamples to Dürer’s conjecture and its flat variants | However you cut it | [Release 051](https://github.com/ganachain-inc/essays/releases/tag/051) | [Read on X](https://x.com/GanachainLabs/status/2136129776603869189) |
 | 050 | Exponential Parallel Repetition for All Multiplayer Games | Every round at once | [Release 050](https://github.com/ganachain-inc/essays/releases/tag/050) | [Read on X](https://x.com/GanachainLabs/status/2135767388398506471) |
 | 049 | A (4/3−ε)-approximation for graphic TSP | Below four thirds | [Release 049](https://github.com/ganachain-inc/essays/releases/tag/049) | [Read on X](https://x.com/GanachainLabs/status/2135405001111634319) |
