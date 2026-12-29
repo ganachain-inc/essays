@@ -6,6 +6,7 @@ Read the issues on X: [@GanachainLabs](https://x.com/GanachainLabs)
 
 | Issue | Paper | Essay | PDF | X |
 |---|---|---|---|---|
+| 054 | Proof of the Harary–Hill conjecture: an exposition | No cleverer drawing | [Release 054](https://github.com/ganachain-inc/essays/releases/tag/054) | [Read on X](https://x.com/GanachainLabs/status/2137941716317696501) |
 | 053 | Robust Passive Quantum Memory in Three Dimensions, Part I: Thermal and Zero-Temperature Perturbative Stability | Left alone, it remembers | [Release 053](https://github.com/ganachain-inc/essays/releases/tag/053) | [Read on X](https://x.com/GanachainLabs/status/2137625380936966441) |
 | 052 | Exploration-based proof of the Kozma–Nitzan inequality | Finite at the threshold | [Release 052](https://github.com/ganachain-inc/essays/releases/tag/052) | [Read on X](https://x.com/GanachainLabs/status/2136492163672482089) |
 | 051 | Counterexamples to Dürer’s conjecture and its flat variants | However you cut it | [Release 051](https://github.com/ganachain-inc/essays/releases/tag/051) | [Read on X](https://x.com/GanachainLabs/status/2136129776603869189) |
