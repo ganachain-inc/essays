@@ -6,6 +6,7 @@ Read the issues on X: [@GanachainLabs](https://x.com/GanachainLabs)
 
 | Issue | Paper | Essay | PDF | X |
 |---|---|---|---|---|
+| 056 | The Exponential Time Hypothesis is False | Count it where it is easy | [Release 056](https://github.com/ganachain-inc/essays/releases/tag/056) | [Read on X](https://x.com/GanachainLabs/status/2138636291793437140) |
 | 055 | Smooth counterexamples to Yau’s nodal upper bound in dimensions three and four | Where the wave stands still | [Release 055](https://github.com/ganachain-inc/essays/releases/tag/055) | [Read on X](https://x.com/GanachainLabs/status/2138410428439183763) |
 | 054 | Proof of the Harary–Hill conjecture: an exposition | No cleverer drawing | [Release 054](https://github.com/ganachain-inc/essays/releases/tag/054) | [Read on X](https://x.com/GanachainLabs/status/2137941716317696501) |
 | 053 | Robust Passive Quantum Memory in Three Dimensions, Part I: Thermal and Zero-Temperature Perturbative Stability | Left alone, it remembers | [Release 053](https://github.com/ganachain-inc/essays/releases/tag/053) | [Read on X](https://x.com/GanachainLabs/status/2137625380936966441) |
